@@ -1,0 +1,12 @@
+services:
+  dice-roller:
+    build: .
+    init: true
+    restart: unless-stopped
+    networks:
+      - edge
+
+networks:
+  edge:
+    external: true
+    name: charmapp_default
